@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================================
+       SEO & Social Sharing Metadata
+       TIP: Update the name, description, and canonical URL with your own info.
+       ========================================================================= -->
+  <title>AC Cuts — Video Editor &amp; Motion Graphics</title>
+  <meta
+    name="description"
+    content="Portfolio of Abhinesh , a professional video editor, motion designer, and colorist crafting cinematic edits, viral reels, commercial spots, and motion graphics."
+  />
+  <meta
+    name="keywords"
+    content="Video Editor Portfolio, Motion Designer, Visual Storyteller, Cinematic Video Editing, Color Grading, Reels Editor, Premiere Pro, After Effects, DaVinci Resolve"
+  />
+  <meta name="author" content="Abhinesh" />
+  <meta name="theme-color" content="#060608" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AC Cuts — Video Editor &amp; Motion Graphics" />
+  <meta
+    property="og:description"
+    content="I create videos that capture attention. Explore cinematic edits, high-retention reels, motion graphics, and commercial work."
+  />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AC Cuts — Video Editor &amp; Motion Graphics" />
+  <meta
+    name="twitter:description"
+    content="Cinematic storytelling, motion graphics, and precision editing for brands and creators."
+  />
+
+  <!-- Structured Data (JSON-LD) for Search Engines -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Abhinesh ",
+      "jobTitle": "Video Editor & Motion Designer",
+      "description": "Professional video editor, motion designer, and visual storyteller specializing in cinematic edits, reels, commercial campaigns, and color grading.",
+      "knowsAbout": [
+        "Video Editing",
+        "Motion Graphics",
+        "Color Grading",
+        "Adobe Premiere Pro",
+        "Adobe After Effects",
+        "DaVinci Resolve",
+        "CapCut"
+      ]
+    }
+  </script>
+
+  <!-- Premium Google Fonts: Syne (Display), Plus Jakarta Sans (Body), JetBrains Mono (Timecodes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessibility: Skip straight to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle Film Grain & Scroll Progress Bar -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Optional Desktop Custom Cursor -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- =========================================================================
+       HEADER & NAVIGATION
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Abhinesh  Studio Home">
+        <img class="brand-logo" src="assets/ac-cuts-logo.png" alt="AC Cuts logo" />
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#portfolio" class="nav-link">Work</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#skills" class="nav-link">Software</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          data-open-hire
+          aria-haspopup="dialog"
+        >
+          <span>Hire Me</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link">About Me</a></li>
+          <li><a href="#portfolio" class="mobile-nav-link">Featured Work</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills &amp; Software</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-primary btn-full" data-open-hire>
+          <span>Hire Me</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       MAIN CONTENT
+       ========================================================================= -->
+  <main id="main-content">
+
+    <!-- -----------------------------------------------------------------------
+         HERO SECTION
+         ----------------------------------------------------------------------- -->
+    <section class="hero section" id="hero" aria-labelledby="hero-heading">
+      <!-- Animated Cinematic Background Elements -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-orb hero-orb--purple" data-parallax="0.06"></div>
+        <div class="hero-orb hero-orb--blue" data-parallax="-0.05"></div>
+        <div class="hero-orb hero-orb--orange" data-parallax="0.03"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-vignette"></div>
+
+        <!-- Subtle Framing Guides -->
+        <div class="viewfinder-corner viewfinder-corner--tl"></div>
+        <div class="viewfinder-corner viewfinder-corner--tr"></div>
+        <div class="viewfinder-corner viewfinder-corner--bl"></div>
+        <div class="viewfinder-corner viewfinder-corner--br"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-meta reveal-up">
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for Selective Projects
+          </span>
+          <span class="timecode-chip" aria-hidden="true">
+            <span>REC</span>
+            <span id="live-timecode">00:00:24:00</span>
+            <span>4K • 24FPS</span>
+          </span>
+        </div>
+
+        <!-- Animated Role Switcher -->
+        <div class="role-badge reveal-up" style="--delay: 80ms">
+          <span class="role-prefix">Crafting visuals as a</span>
+          <span class="role-rotator" aria-live="polite">
+            <span class="role-word is-active">Video Editor</span>
+            <span class="role-word">Motion Designer</span>
+            <span class="role-word">Visual Storyteller</span>
+          </span>
+        </div>
+
+        <h1 class="hero-title reveal-up" id="hero-heading" style="--delay: 140ms">
+          I CREATE VIDEOS THAT
+          <span class="text-gradient">CAPTURE ATTENTION.</span>
+        </h1>
+
+        <p class="hero-subtitle reveal-up" style="--delay: 220ms">
+          Transforming raw footage into high-impact visual stories. I combine frame-accurate
+          pacing, sound design, bespoke motion graphics, and cinematic color grading to help
+          brands and creators command every second of screen time.
+        </p>
+
+        <div class="hero-cta-group reveal-up" style="--delay: 300ms">
+          <button type="button" class="btn btn-primary btn-lg btn-glow" data-open-hire>
+            <span>Hire Me</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <a href="#portfolio" class="btn btn-accent-blue btn-lg">
+            <span>View My Work</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Editorial Stats Strip -->
+        <div class="hero-stats reveal-up" style="--delay: 380ms">
+          <div class="stat-item">
+            <span class="stat-value">40+</span>
+            <span class="stat-label">Films &amp; Campaigns Cut</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value">10M+</span>
+            <span class="stat-label">Organic Views Driven</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value">2+ Yrs</span>
+            <span class="stat-label">Post-Production Craft</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Cue -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Me section">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+        <span class="scroll-cue-text">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         ABOUT ME SECTION
+         ----------------------------------------------------------------------- -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">01 // ABOUT ME</span>
+          <h2 class="section-title" id="about-heading">
+            Cutting Beyond the Timeline.
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Editorial Visual Timeline Card -->
+          <div class="about-visual reveal-up" data-parallax="0.03">
+            <div class="studio-card">
+              <div class="studio-card-top">
+                <span class="studio-badge">POST-PRODUCTION STUDIO</span>
+                <span class="studio-fps">23.976 FPS • REC.709</span>
+              </div>
+
+              <div class="studio-viewport" aria-hidden="true">
+                <div class="viewport-glow"></div>
+                <div class="viewport-waveform">
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="viewport-label">
+                  <span class="mono-tag">TIMELINE_MASTER_V04</span>
+                  <strong>Storytelling Through Rhythm &amp; Frame</strong>
+                </div>
+              </div>
+
+              <!-- Stylized NLE Timeline Tracks -->
+              <div class="nle-tracks" aria-hidden="true">
+                <div class="nle-track">
+                  <span class="track-label">V3</span>
+                  <div class="track-clip clip-purple" style="left: 12%; width: 38%;">Motion Title</div>
+                  <div class="track-clip clip-orange" style="left: 58%; width: 30%;">LUT Grade</div>
+                </div>
+                <div class="nle-track">
+                  <span class="track-label">V1</span>
+                  <div class="track-clip clip-blue" style="left: 4%; width: 44%;">A-Roll 4K</div>
+                  <div class="track-clip clip-blue" style="left: 50%; width: 46%;">B-Roll SlowMo</div>
+                </div>
+                <div class="nle-track">
+                  <span class="track-label">A1</span>
+                  <div class="track-clip clip-teal" style="left: 4%; width: 92%;">Sound Design + Score</div>
+                </div>
+                <div class="nle-playhead"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Narrative Content -->
+          <div class="about-content reveal-up" style="--delay: 120ms">
+            <p class="about-lead">
+              I'm <strong>Abhinesh.c</strong>, an independent video editor and motion designer
+              obsessed with pacing, emotional resonance, and visual precision.
+            </p>
+
+            <div class="about-pillars">
+              <article class="pillar-item">
+                <h3 class="pillar-title">Editing Experience</h3>
+                <p class="pillar-text">
+                  Over two years in commercial post-production, I've shaped high-converting
+                  brand films, documentary-style YouTube essays, and kinetic social reels for
+                  tech startups, lifestyle labels, and top-tier creators worldwide.
+                </p>
+              </article>
+
+              <article class="pillar-item">
+                <h3 class="pillar-title">Creative Approach</h3>
+                <p class="pillar-text">
+                  Every edit starts with story architecture and sound design. I lock the
+                  emotional rhythm first, then layer seamless match cuts, tactile audio cues,
+                  and intentional typography that keep viewers watching to the final frame.
+                </p>
+              </article>
+
+              <article class="pillar-item">
+                <h3 class="pillar-title">Passion for Cinema &amp; Motion</h3>
+                <p class="pillar-text">
+                  Blending filmic color science with bespoke After Effects motion graphics, I
+                  treat every 15-second reel and 15-minute documentary with the same cinema-first
+                  craftsmanship.
+                </p>
+              </article>
+            </div>
+
+            <div class="about-actions">
+              <a href="#portfolio" class="btn btn-secondary">
+                <span>Explore Selected Edits</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-accent-orange">
+                <span>Let's Work Together</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         PORTFOLIO / FEATURED PROJECTS SECTION
+         ----------------------------------------------------------------------- -->
+    <section class="portfolio section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="portfolio-header">
+          <div class="section-header reveal-up">
+            <span class="section-eyebrow">02 // FEATURED PROJECTS</span>
+            <h2 class="section-title" id="portfolio-heading">
+              Selected Cuts &amp; Visuals.
+            </h2>
+          </div>
+
+          <!-- Category Filter Controls -->
+          <div
+            class="filter-bar reveal-up"
+            role="tablist"
+            aria-label="Filter projects by category"
+            style="--delay: 100ms"
+          >
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              All Work
+            </button>
+            <button type="button" class="filter-btn" data-filter="Cinematic Edits" role="tab" aria-selected="false">
+              Cinematic Edits
+            </button>
+            <button type="button" class="filter-btn" data-filter="Reels" role="tab" aria-selected="false">
+              Reels
+            </button>
+            <button type="button" class="filter-btn" data-filter="Motion Graphics" role="tab" aria-selected="false">
+              Motion Graphics
+            </button>
+            <button type="button" class="filter-btn" data-filter="Commercial Edits" role="tab" aria-selected="false">
+              Commercial Edits
+            </button>
+          </div>
+        </div>
+
+        <!--
+          Project cards are populated from the clean PROJECTS array inside script.js
+          so you can easily swap in your own video URLs and thumbnail images in one place.
+        -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         SERVICES SECTION
+         ----------------------------------------------------------------------- -->
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal-up">
+          <span class="section-eyebrow">03 // MY SERVICES</span>
+          <h2 class="section-title" id="services-heading">
+            Tailored Post-Production Craft.
+          </h2>
+          <p class="section-lead">
+            End-to-end editing, motion design, and finishing engineered to elevate your visual
+            presence across every screen.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card reveal-up" style="--delay: 0ms; --card-accent: var(--accent-purple);">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="6" y="2" width="12" height="20" rx="3" stroke="currentColor" stroke-width="1.8" />
+                <path d="M10 9.5v5l4.5-2.5L10 9.5Z" fill="currentColor" />
+                <path d="M10 5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="service-title">Instagram Reels Editing</h3>
+            <p class="service-desc">
+              Scroll-stopping vertical edits built around 3-second hooks, dynamic captions,
+              speed ramps, and punchy sound design engineered for retention.
+            </p>
+            <span class="service-tag">9:16 Vertical • High Retention</span>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal-up" style="--delay: 70ms; --card-accent: var(--accent-blue);">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="5" width="20" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M2 9h20M2 15h20M7 5v4m5-4v4m5-4v4M7 15v4m5-4v4m5-4v4" stroke="currentColor" stroke-width="1.6" />
+              </svg>
+            </div>
+            <h3 class="service-title">Cinematic Video Editing</h3>
+            <p class="service-desc">
+              Narrative-driven cuts with emotional pacing, atmospheric soundscapes, seamless
+              match transitions, and film-festival storytelling polish.
+            </p>
+            <span class="service-tag">Narrative • Documentary • Music</span>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal-up" style="--delay: 140ms; --card-accent: var(--accent-orange);">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="m12 12 8-4.5M12 12v9M12 12 4 7.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="service-title">Motion Graphics</h3>
+            <p class="service-desc">
+              Custom 2D/3D kinetic typography, UI product animations, logo reveals, and data
+              visualizations crafted in After Effects to clarify complex ideas.
+            </p>
+            <span class="service-tag">After Effects • Kinetic UI</span>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal-up" style="--delay: 210ms; --card-accent: var(--accent-purple);">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="2.5" y="4.5" width="19" height="15" rx="4" stroke="currentColor" stroke-width="1.8" />
+                <path d="m10 9.2 5.2 2.8-5.2 2.8V9.2Z" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 class="service-title">YouTube Video Editing</h3>
+            <p class="service-desc">
+              Long-form storytelling engineered for AVD: structured story arcs, B-roll pacing,
+              custom visual explainers, and clean audio mastering.
+            </p>
+            <span class="service-tag">Long-Form • Creator Growth</span>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card reveal-up" style="--delay: 280ms; --card-accent: var(--accent-orange);">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 13v-2a2 2 0 0 1 2-2h3.5l6.8-3.8A1 1 0 0 1 17.8 6v12a1 1 0 0 1-1.5.8L9.5 15H6a2 2 0 0 1-2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M9.5 15 11 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="service-title">Promotional Video Editing</h3>
+            <p class="service-desc">
+              High-converting launch films, brand anthems, and paid social ads designed to
+              command attention and drive measurable customer action.
+            </p>
+            <span class="service-tag">Brand Ads • Product Launches</span>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card reveal-up" style="--delay: 350ms; --card-accent: var(--accent-blue);">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="9" r="5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="8.8" cy="14.5" r="5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="15.2" cy="14.5" r="5" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </div>
+            <h3 class="service-title">Color Grading</h3>
+            <p class="service-desc">
+              Shot-matching, skin-tone preservation, film emulation, and mood-defining color
+              pipelines in DaVinci Resolve for a unified theatrical look.
+            </p>
+            <span class="service-tag">DaVinci Resolve • ACES / LOG</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         SKILLS & SOFTWARE SECTION
+         ----------------------------------------------------------------------- -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">04 // SKILLS &amp; SOFTWARE</span>
+          <h2 class="section-title" id="skills-heading">
+            Industry-Standard Arsenal.
+          </h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Adobe Premiere Pro -->
+          <article class="skill-card reveal-up" style="--delay: 0ms; --tool-color: #9999ff;" data-skill-card>
+            <div class="skill-top">
+              <div class="tool-badge tool-badge--pr" aria-hidden="true">Pr</div>
+              <div class="skill-meta">
+                <h3 class="skill-name">Adobe Premiere Pro</h3>
+                <span class="skill-role">Primary NLE &amp; Narrative Assembly</span>
+              </div>
+              <span class="skill-percent" data-target="96">0%</span>
+            </div>
+            <p class="skill-summary">
+              Multi-cam assembly, proxy 4K/8K workflows, rhythmic cutting, and precision audio mixing.
+            </p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe Premiere Pro proficiency 96%">
+              <div class="skill-bar-fill" data-width="96%"></div>
+            </div>
+          </article>
+
+          <!-- Adobe After Effects -->
+          <article class="skill-card reveal-up" style="--delay: 90ms; --tool-color: #c084fc;" data-skill-card>
+            <div class="skill-top">
+              <div class="tool-badge tool-badge--ae" aria-hidden="true">Ae</div>
+              <div class="skill-meta">
+                <h3 class="skill-name">Adobe After Effects</h3>
+                <span class="skill-role">Motion Graphics &amp; Compositing</span>
+              </div>
+              <span class="skill-percent" data-target="92">0%</span>
+            </div>
+            <p class="skill-summary">
+              Keyframe curves, 3D camera tracking, rotoscoping, kinetic typography, and custom VFX.
+            </p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe After Effects proficiency 92%">
+              <div class="skill-bar-fill" data-width="92%"></div>
+            </div>
+          </article>
+
+          <!-- DaVinci Resolve -->
+          <article class="skill-card reveal-up" style="--delay: 180ms; --tool-color: #38bdf8;" data-skill-card>
+            <div class="skill-top">
+              <div class="tool-badge tool-badge--dr" aria-hidden="true">Dr</div>
+              <div class="skill-meta">
+                <h3 class="skill-name">DaVinci Resolve</h3>
+                <span class="skill-role">Color Grading &amp; Finishing</span>
+              </div>
+              <span class="skill-percent" data-target="90">0%</span>
+            </div>
+            <p class="skill-summary">
+              Node-based color science, halation &amp; grain emulation, power windows, and HDR delivery.
+            </p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="DaVinci Resolve proficiency 90%">
+              <div class="skill-bar-fill" data-width="90%"></div>
+            </div>
+          </article>
+
+          <!-- CapCut -->
+          <article class="skill-card reveal-up" style="--delay: 270ms; --tool-color: #fb923c;" data-skill-card>
+            <div class="skill-top">
+              <div class="tool-badge tool-badge--cc" aria-hidden="true">Cc</div>
+              <div class="skill-meta">
+                <h3 class="skill-name">CapCut</h3>
+                <span class="skill-role">Rapid Social &amp; Reels Turnaround</span>
+              </div>
+              <span class="skill-percent" data-target="95">0%</span>
+            </div>
+            <p class="skill-summary">
+              Agile short-form ideation, styled auto-captions, beat-synced reels, and rapid revisions.
+            </p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="CapCut proficiency 95%">
+              <div class="skill-bar-fill" data-width="95%"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         CONTACT SECTION
+         ----------------------------------------------------------------------- -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel reveal-up">
+          <div class="contact-glow" aria-hidden="true"></div>
+
+          <span class="section-eyebrow">05 // START A PROJECT</span>
+          <h2 class="contact-heading" id="contact-heading">
+            LET'S CREATE SOMETHING
+            <span class="text-gradient">AMAZING.</span>
+          </h2>
+          <p class="contact-subtitle">
+            Have raw footage ready to transform or a campaign launching soon? Reach out directly
+            and let's craft an edit your audience can't scroll past.
+          </p>
+
+          <!-- Primary Flagship CTAs -->
+          <div class="contact-primary-actions">
+            <a
+              href="mailto:hello@alexmercer.studio?subject=Video%20Editing%20Project%20Inquiry"
+              class="btn btn-primary btn-xl btn-glow"
+              id="email-me-btn"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.9" />
+                <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Email Me</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-accent-orange btn-xl btn-glow-orange"
+              data-open-hire
+              aria-haspopup="dialog"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3l2.5 5.5L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.8L12 3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+              </svg>
+              <span>Hire Me</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Direct Social & Quick-Copy Channels -->
+          <div class="contact-social-actions">
+            <a
+              href="https://instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-social btn-social--instagram"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+              </svg>
+              <span>Instagram</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17 17 7m0 0H9m8 0v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a
+              href="https://wa.me/15550192834?text=Hi%20Alex%2C%20I%27d%20love%20to%20discuss%20a%20video%20editing%20project!"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-social btn-social--whatsapp"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.1A8.5 8.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M9.5 9.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .4-.1.6l-.4.5c-.1.1-.1.3 0 .5.4.8 1.2 1.5 2 1.9.2.1.4.1.5 0l.5-.4c.2-.1.4-.2.6-.1l1.4.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.5.3-1.4.4-2.5 0-1.6-.6-3.1-2-4-3.7-.6-1-.6-2-.2-2.7Z" fill="currentColor" />
+              </svg>
+              <span>WhatsApp</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17 17 7m0 0H9m8 0v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="copy-email-btn"
+              data-email="hello@alexmercer.studio"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+              <span>Copy Email Address</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-text">MERCER<span class="brand-accent">.CUTS</span></span>
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> Alex Mercer. Crafted frame by frame.
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <a href="#hero" class="btn btn-secondary btn-sm" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg class="btn-arrow btn-arrow--up" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       VIDEO PREVIEW MODAL
+       ========================================================================= -->
+  <div
+    class="modal-backdrop"
+    id="video-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    hidden
+  >
+    <div class="modal-dialog modal-dialog--video">
+      <button
+        type="button"
+        class="modal-close"
+        id="video-modal-close"
+        aria-label="Close video preview"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-media-stage" id="modal-media-stage">
+        <!-- Real <video> plays automatically when project.videoSrc is set in script.js -->
+        <video
+          id="modal-video-player"
+          class="modal-video"
+          controls
+          playsinline
+          preload="metadata"
+          hidden
+        ></video>
+
+        <!-- Interactive Cinematic Preview Canvas (shown when using placeholder videoSrc) -->
+        <div class="preview-simulator" id="preview-simulator">
+          <canvas id="preview-canvas" class="preview-canvas" width="960" height="540"></canvas>
+          <div class="preview-hud">
+            <div class="preview-hud-top">
+              <span class="preview-rec-badge"><span class="brand-rec-dot"></span> SHOWREEL PREVIEW</span>
+              <span class="preview-tc" id="preview-timecode">00:00:00:00</span>
+            </div>
+            <div class="preview-controls">
+              <button type="button" class="btn btn-primary btn-sm" id="sim-play-btn">
+                <span id="sim-play-label">Pause Reel</span>
+              </button>
+              <div class="sim-progress-track" aria-hidden="true">
+                <div class="sim-progress-fill" id="sim-progress-fill"></div>
+              </div>
+              <span class="preview-hint">Replace <code>videoSrc</code> in script.js for MP4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-info">
+        <div class="modal-info-header">
+          <span class="project-category-pill" id="modal-project-category">Category</span>
+          <span class="modal-duration" id="modal-project-duration">01:30</span>
+        </div>
+        <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+        <p class="modal-description" id="modal-project-desc"></p>
+
+        <dl class="modal-specs">
+          <div class="spec-box">
+            <dt>Client</dt>
+            <dd id="modal-project-client">—</dd>
+          </div>
+          <div class="spec-box">
+            <dt>Role</dt>
+            <dd id="modal-project-role">—</dd>
+          </div>
+          <div class="spec-box">
+            <dt>Tools</dt>
+            <dd id="modal-project-tools">—</dd>
+          </div>
+        </dl>
+
+        <div class="modal-footer-cta">
+          <button type="button" class="btn btn-primary" id="modal-book-similar">
+            <span>Book a Similar Edit</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       HIRE ME / PROJECT BRIEF MODAL
+       ========================================================================= -->
+  <div
+    class="modal-backdrop"
+    id="hire-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="hire-modal-title"
+    hidden
+  >
+    <div class="modal-dialog modal-dialog--hire">
+      <button
+        type="button"
+        class="modal-close"
+        id="hire-modal-close"
+        aria-label="Close project inquiry modal"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="hire-modal-body">
+        <span class="section-eyebrow">PROJECT BRIEF</span>
+        <h3 class="modal-title" id="hire-modal-title">Let's Cut Your Next Project.</h3>
+        <p class="modal-description">
+          Share a few quick details below and send your brief directly via Email or WhatsApp.
+        </p>
+
+        <form id="hire-form" class="hire-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="client-name">Your Name</label>
+              <input type="text" id="client-name" name="name" placeholder="Jordan Blake" required />
+            </div>
+            <div class="form-group">
+              <label for="client-email">Email Address</label>
+              <input type="email" id="client-email" name="email" placeholder="jordan@brand.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="project-type">Project Category</label>
+            <select id="project-type" name="projectType">
+              <option value="Cinematic Video Editing">Cinematic Video Editing</option>
+              <option value="Instagram Reels / Shorts">Instagram Reels / Short-Form</option>
+              <option value="Motion Graphics">Motion Graphics &amp; Title Design</option>
+              <option value="YouTube Video Editing">YouTube Video Editing</option>
+              <option value="Promotional / Commercial Edit">Promotional / Commercial Edit</option>
+              <option value="Color Grading">Color Grading</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="project-brief">Project Details &amp; Timeline</label>
+            <textarea
+              id="project-brief"
+              name="brief"
+              rows="3"
+              placeholder="Tell me about your footage, target length, style references, and deadline..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="hire-form-actions">
+            <button type="submit" class="btn btn-primary btn-glow">
+              <span>Send via Email</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button type="button" class="btn btn-social btn-social--whatsapp" id="send-whatsapp-btn">
+              <span>Send via WhatsApp</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17 17 7m0 0H9m8 0v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
